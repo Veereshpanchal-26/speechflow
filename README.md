@@ -60,3 +60,24 @@ Deploy the Whisper service and Spring Boot API as separate services. Set `WHISPE
 ## Developer
 
 Developed as part of the Procucev AI Tech Hiring Assignment.
+
+## Database Integration
+
+SpeechFlow uses MySQL to store transcription records.
+
+### Database Features
+
+- Automatic table creation using Spring Data JPA.
+- Store transcription text.
+- Store detected language.
+- Store creation date and time.
+- Retrieve previous transcription records.
+- Update and delete saved records.
+
+### Entity
+
+Transcription:
+- id
+- text
+- language
+- createdAt
