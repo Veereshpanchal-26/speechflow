@@ -49,3 +49,14 @@ The dashboard records audio in the browser using MediaRecorder and sends it to t
 
 ## Deployment
 Deploy the Whisper service and Spring Boot API as separate services. Set `WHISPER_URL` in Spring Boot to the public Whisper service `/transcribe` endpoint. Configure a managed MySQL database and set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD`. The Spring Boot service serves the frontend from its own static resources. Free hosting plans may sleep and model download/startup may exceed their limits; verify a live deployment before sharing its URL.
+## Project Modules
+
+- Spring Boot REST API
+- MySQL Database
+- Multilingual Speech Recognition
+- Transcription History Dashboard
+- CRUD Operations
+
+## Developer
+
+Developed as part of the Procucev AI Tech Hiring Assignment.
